@@ -6,9 +6,11 @@ import "../globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
-export const metadata: Metadata = {
+export const metadata = {
   title: "Threads",
-  description: "Threads clone",
+  icons: {
+    icon: "/app/favicon.ico",
+  },
 };
 
 export default function RootLayout({
